@@ -1,0 +1,25 @@
+# ROS 2
+install/
+build/
+log/
+.colcon/
+.ament/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+*.egg-info/
+.eggs/
+
+# IDEs
+.vscode/
+.idea/
+
+# Project specific
+results/
+models/
+images/
