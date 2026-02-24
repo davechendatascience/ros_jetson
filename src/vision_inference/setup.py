@@ -27,6 +27,7 @@ setup(
     entry_points={
         'console_scripts': [
             'inference_node = vision_inference.inference_node:main',
+            'inference_pytorch_node = vision_inference.inference_pytorch_node:main',
             'image_client = vision_inference.image_client_node:main',
         ],
     },
